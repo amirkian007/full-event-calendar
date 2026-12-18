@@ -1,19 +1,19 @@
 
 # Full Event Calendar
 
-<img src="https://github.com/persianpack/full-event-calendar/blob/main/docs/public/image0.png" alt="full-event-calendar-v" width="400px" style="border-radius: 14px"><img src="https://github.com/persianpack/full-event-calendar/blob/main/docs/public/video1.gif" alt="full-event-calendar" width="400px" style="border-radius: 14px;margin-left: 10px;">
+<img src="./docs/public/image0.png" alt="full-event-calendar-v" width="400px" style="border-radius: 14px"><img src="./docs/public/video1.gif" alt="full-event-calendar" width="400px" style="border-radius: 14px;margin-left: 10px;">
 
 ## About
 Full Event Calendar is a simple, lightweight, and fast event calendar that renders in any framework or library. It supports 18 calendars and 100 locales, powered by [Solid.js](https://solidjs.com/) and [Intl](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl).
 
 Inspired by [FullCalendar](https://fullcalendar.io/) and [ClickUp](https://clickup.com/).
 ## Demo
-Check out Live demo at [**_https://persianpack.github.io/full-event-calendar/ex.html_**](https://persianpack.github.io/full-event-calendar/ex.html) and full Docs at [**_https://persianpack.github.io/full-event-calendar/_**](https://persianpack.github.io/full-event-calendar/)
-<!-- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Locale/getCalendars#supported_calendar_types -->
+Check out the [live demo](https://amirkian007.github.io/full-event-calendar/ex.html) and the [full documentation](https://amirkian007.github.io/full-event-calendar/).
+<!-- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/supportedValuesOf#supported_calendar_types -->
 Connectors:
 
-- [React](https://github.com/persianpack/full-event-calendar/tree/main/packages/react)
-- [Vue 3](https://github.com/persianpack/full-event-calendar/tree/main/packages/vue3)
+- [React](./packages/react/README.md)
+- [Vue 3](./packages/vue3/README.md)
 
 ## Features
 - ✔️ Built with typescript and [**_solid.js_**](https://www.solidjs.com/)(fastest ui library).
@@ -33,13 +33,13 @@ Connectors:
 - [**_Demo_**](#demo)
 - [**_Installation_**](#installation)
 - [**_Basic Usage_**](#basic-usage)
-- [**_Api_**](#Api)
+- [**_Api_**](#api)
   - [**__Calendar Class__**](#calendar-class)
   - [**_Options_**](#options)
   - [**_Methods_**](#methods)
 - [**_Styling_**](#styling)
-  - [**_Css varibales_**](#css-varibles)
-- [**_Author_**](#author)
+  - [**_CSS variables_**](#css-variables)
+- [**_Contributing_**](#contributing)
 - [**_License_**](#license)
 
 
@@ -63,11 +63,11 @@ available grid plugins:
 
 A simple vanill example would be like this :
 
-Check out [**__Options__**](#props) for properites
+Check out [**__Options__**](#options) for properites
 
-[**__Vue usage__**](#https://github.com/persianpack/full-event-calendar/tree/main/packages/vue3#basic-usage)
+[**__Vue usage__**](./packages/vue3/README.md#basic-usage)
 
-[**__React usage__**](#https://github.com/persianpack/full-event-calendar/tree/main/packages/react#basic-usage)
+[**__React usage__**](./packages/react/README.md#basic-usage)
 
 Vanilla JS:
 ```js
@@ -190,14 +190,13 @@ The `Calendar` class represents a calendar component that can be rendered in a s
    plugins: [DailyGridPlugin, WeeklyGridPlugin, MonthGridPlugin, ListPlugin],
   // ..
   ```
-   <!-- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Locale/getCalendars#supported_calendar_types -->
-  <!-- [**_Groups_**](#css-class) -->
+   <!-- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/supportedValuesOf#supported_calendar_types -->
 
 ### `calendar`
   - Type : String
   - Default : gregory
 
-   The type of calendar to be used . the Calendar formatting is done with javascript [**_Intl_**](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Locale/getCalendars#supported_calendar_types) avalible calendars : 
+   The type of calendar to be used . the Calendar formatting is done with javascript [**_Intl_**](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/supportedValuesOf#supported_calendar_types) avalible calendars :
    `buddhist`,`chinese`,`coptic`,`dangi`,`ethioaa`,`ethiopic`,`gregory`,`hebrew`,`indian`,`islamic`,`islamic-umalqura`,`islamic-umalqura`,`islamic-tbla`,`islamic-civil`,`islamic-rgsa`,`iso8601`,`iso8601`,`japanese`,`persian`,`roc`,`islamicc`
      or just run this code to see the avalible timeZones :
 
@@ -593,7 +592,7 @@ export interface EventPayLoads {
 
 ## Styling
 
-### Css varibles
+### CSS variables
 to use sass varibles import the SCSS file insted of Css, then import custom varibles,
 example:
 
